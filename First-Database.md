@@ -125,7 +125,10 @@ as sysdba : 관리자 권한으로
 
 ​
 
+```
 sqlplus / as sysdba
+
+```
 
 ​
 
@@ -133,13 +136,20 @@ sqlplus / as sysdba
 
 (원격으로 쓸 수 있는 계정 생성)
 
+```
 create user 아이디 identified by 비번;
+
+```
 
 ​
 
 이제 그 아이디에 권한을 부여
 
+```
+
 grant connect, resource, dba to 아이디;
+
+```
 
 ​
 
@@ -173,13 +183,14 @@ jdbc : JavaDBConnector
 
 instant 들어가서 cmd
 
+```
 sqlplus 아이디/비번@ip주소:1521/DB이름(xe)
-
-​
 
 create sequence aa_seq;
 
 lsnrctl
+
+```
 
 ​
 
